@@ -1,0 +1,221 @@
+/* LARGE-SCREEN */
+
+@media screen and (max-width:992px) {
+
+    .h1,
+    .p {
+        text-align: center;
+    }
+
+    .buttons {
+
+        justify-content: center;
+    }
+
+    .lg-p {
+        text-align: center;
+    }
+
+    .lets-go-container {
+        flex-direction: column;
+    }
+
+
+
+    .lg-input {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .lets-go-container div input {
+        width: 500px;
+    }
+
+
+    .terework-img {
+        margin-inline: auto;
+    }
+
+    .dots {
+        margin-top: 150px;
+    }
+
+    .colu {
+        margin-inline: auto;
+
+    }
+
+    .terework1 {
+        margin-top: 25px;
+        align-items: center !important;
+
+    }
+
+    .terework1 h3,
+    p {
+        text-align: center !important;
+    }
+
+
+    .tb-heading h5 {
+        font-size: 30px;
+    }
+
+    .tb-bg-img{
+    display: none;
+    }
+
+    .footerbtn{
+        display: flex;
+        justify-content: center;
+    }
+
+
+
+
+
+
+
+
+}
+
+/* MEDIUM-SCREEN */
+
+@media screen and (max-width:768px) {
+    .h1 {
+        text-align: center;
+        font-size: 40px;
+    }
+
+    .p {
+        text-align: center;
+        font-size: 17px;
+
+    }
+
+    .lg-p {
+        text-align: center;
+    }
+
+
+
+    .buttons {
+
+        margin-top: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+
+    }
+
+    .d-btn {
+        font-size: 15px;
+    }
+
+    .d-btn img {
+        height: 25px;
+    }
+
+    .hero-img img {
+        width: 350px;
+
+    }
+
+    .lets-go-container div input {
+        width: 400px;
+    }
+
+    .mob-img img {
+        width: 180px;
+    }
+
+}
+
+
+
+
+/* SMALL-SCREEN */
+
+
+@media screen and (max-width:576px) {
+    .hero-img img {
+        width: 250px;
+
+    }
+
+
+    .lets-go-container div input {
+        width: 300px;
+    }
+
+    .tere-row {
+        flex-direction: column;
+    }
+
+    .terework-img {
+        margin-top: 70px;
+    }
+
+    .terework-img>.dots {
+        margin-top: 200px;
+
+    }
+
+     .tb-heading h5 {
+        font-size: 20px;
+    }
+
+    .tb-heading h1{
+    font-size: 70px;
+}
+
+.tb-col1 p{
+     color: #9E9DA2;
+    font-size: 15px;
+}
+
+
+.tb-heading{
+    flex-wrap: wrap;
+}
+
+.tb-col1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important;
+    padding: 0!important;
+}
+
+
+.tf h5{
+text-align: center;
+}
+.tf p {
+  text-align: center !important;
+
+}
+
+.f-btn{
+    justify-content: center;
+}
+
+.px-5{
+margin-left: 0;
+margin-right: 0;
+}
+
+}
+
+
+
+/* EXTRA-SMALL */
+
+@media screen and (min-width:576px) {
+
+
+
+}
